@@ -1,0 +1,8 @@
+{
+  "version": "1.1.0",
+  "url": "https://raw.githubusercontent.com/orled9-signage/stadium-scoreboard-updates/main/StadiumScoreboard-Setup-1.1.0.exe",
+  "sha256": "ee1e582e4bcf4bdf1f4af7ee10fea0e9ff1973af7f493b5e088680602cfff39b",
+  "size": 98433383,
+  "notes": "Goal animation, frameless display with pixel position and size, automatic updates",
+  "published": "2026-12-12T20:43:19.457Z"
+}
