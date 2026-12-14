@@ -1,7 +1,7 @@
-version: 1.2.0
+version: 1.3.0
 files:
-  - url: StadiumScoreboard-Setup-1.2.0.exe
-    sha512: TbV0udVW02pLlsICKRm2H7vDQv31q6sDkwbaK1lMjSGe4zSIBDXRyeo/DKG1IS3NS+48BniDz3Q6L2dzT3vwrw==
-path: StadiumScoreboard-Setup-1.2.0.exe
-sha512: TbV0udVW02pLlsICKRm2H7vDQv31q6sDkwbaK1lMjSGe4zSIBDXRyeo/DKG1IS3NS+48BniDz3Q6L2dzT3vwrw==
-releaseDate: '2026-12-14T19:29:58.268Z'
+  - url: StadiumScoreboard-Setup-1.3.0.exe
+    sha512: WcEdtCkLSomPu/l+qiRXKw+pwrE9ah6SsfoVQjZwf1m6r7qMMjrW6VP9vyr4J+pEZY4vIQSHnnHX70yceQlVCA==
+path: StadiumScoreboard-Setup-1.3.0.exe
+sha512: WcEdtCkLSomPu/l+qiRXKw+pwrE9ah6SsfoVQjZwf1m6r7qMMjrW6VP9vyr4J+pEZY4vIQSHnnHX70yceQlVCA==
+releaseDate: '2026-12-14T20:26:39.005Z'
